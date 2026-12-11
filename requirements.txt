@@ -1,2 +1,0 @@
-# Compatibility wrapper. Dependency metadata lives in pyproject.toml.
--e .[dev]
